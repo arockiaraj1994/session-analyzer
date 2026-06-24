@@ -1,0 +1,4 @@
+# Optional — only needed to render report.pdf directly (headless/automated).
+# If absent, report.json / report.md / report.html are still written; open
+# report.html in any browser and "Save as PDF" (the HTML is print-optimized).
+weasyprint>=60

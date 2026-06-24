@@ -1,0 +1,14 @@
+{
+  "name": "session-analyzer",
+  "displayName": "Session Analyzer",
+  "version": "1.2.0",
+  "description": "Grade how you use Claude Code: scores a session across 12 prompting/cost/workflow dimensions and renders an interactive HTML + Markdown + PDF report. Sibling to session-report — that tool says what happened; this one grades how well.",
+  "author": {
+    "name": "arockiaraj",
+    "email": "arockiaraj@batonsystems.com"
+  },
+  "homepage": "https://github.com/arockiaraj1994/session-analyzer",
+  "repository": "https://github.com/arockiaraj1994/session-analyzer",
+  "license": "Apache-2.0",
+  "keywords": ["session", "analysis", "cost", "telemetry", "scoring", "report"]
+}

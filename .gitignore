@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+
+# Generated analysis output (default out-dir) and ingested input
+session-analyzer/
+/session-report.json

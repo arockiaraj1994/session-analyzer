@@ -1,0 +1,89 @@
+{
+  "meta": { "generated_at": "2026-06-23T11:49:00Z", "window_days": 7, "tool_version": "session-report 1.x" },
+  "totals": {
+    "sessions": 27,
+    "human_messages": 270,
+    "api_calls": 2743,
+    "input_tokens": 303390000,
+    "cache_read_tokens": 296600000,
+    "cache_create_tokens": 6650000,
+    "uncached_input_tokens": 142000,
+    "output_tokens": 1746000,
+    "wall_clock_hours": 54.0,
+    "active_hours": 16.6,
+    "cache_breaks_over_100k": 5,
+    "max_session_tokens": 71000000
+  },
+  "skills": {
+    "deep-research": 48, "frontend-design": 1, "clear": 9, "model": 11, "effort": 3,
+    "plan": 1, "graphify": 1, "dev-playbook": 4, "session-report": 1, "claude-in-chrome": 3, "mcp": 1
+  },
+  "git_events": { "branch_creates": 6, "commits": 14, "pushes": 8 },
+  "subagents": {
+    "total_calls": 102, "total_tokens": 22150000,
+    "by_type": {
+      "Explore": { "calls": 70, "tokens": 16800000, "cache_rate": 93.4 },
+      "Plan": { "calls": 12, "tokens": 1270000, "cache_rate": 93.4 },
+      "general-purpose": { "calls": 20, "tokens": 4080000, "cache_rate": 79.5 }
+    }
+  },
+  "sessions": [
+    { "id": "9e4057", "project": "karavan-app", "tokens": 71000000, "duration_min": 418, "api_calls": 627, "human_messages": 39 },
+    { "id": "c69e32", "project": "platform-components", "tokens": 56000000, "duration_min": 300, "api_calls": 280, "human_messages": 28 },
+    { "id": "05b56f", "project": "integration-manager", "tokens": 33000000, "duration_min": 210, "api_calls": 190, "human_messages": 25 }
+  ],
+  "cache_breaks": [
+    { "date": "2026-06-18", "session_id": "05b56f", "project": "integration-manager", "uncached": 372985, "total": 389388, "trigger": "effort_switch" },
+    { "date": "2026-06-16", "session_id": "1d9f55", "project": "platform-components", "uncached": 300707, "total": 318000, "trigger": "long_context" },
+    { "date": "2026-06-17", "session_id": "9e4057", "project": "karavan-app", "uncached": 295122, "total": 310000, "trigger": "idle_gap" },
+    { "date": "2026-06-16", "session_id": "1d9f55", "project": "platform-components", "uncached": 216348, "total": 230000, "trigger": "plan_approval" },
+    { "date": "2026-06-17", "session_id": "6f6bb0", "project": "karavan-app", "uncached": 101398, "total": 120000, "trigger": "model_switch" }
+  ],
+  "turns": [
+    { "session_id": "05b56f", "prompt": "Yes make the changes and update the relevant docs", "tokens": 36500000, "api_calls": 145, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "c69e32", "prompt": "Now focus on the Topology screen - bring the same premium feel. Do a deep check and plan and ask questions.", "tokens": 15200000, "api_calls": 82, "subagent_calls": 8, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Move the Complexity header to left and stats should be full name", "tokens": 11600000, "api_calls": 58, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Bug: When starting dev mode the UI keep switching tabs", "tokens": 9800000, "api_calls": 23, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "1d9f55", "prompt": "Approved the plan", "tokens": 8900000, "api_calls": 65, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "6f6bb0", "prompt": "Here is the Integration UI, build an awesome UI. Create new git branch.", "tokens": 8800000, "api_calls": 154, "subagent_calls": 4, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Any other better plan / design for the left pane, do check the web", "tokens": 3200000, "api_calls": 296, "subagent_calls": 67, "effort": "high", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Make the premium feel on the Files tab, polish the header spacing", "tokens": 4100000, "api_calls": 40, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "c69e32", "prompt": "Redesign the dashboard header cards, make it look better", "tokens": 5000000, "api_calls": 44, "subagent_calls": 2, "effort": "high", "model": "opus" },
+
+    { "session_id": "9e4057", "prompt": "Move it 2px to the left", "tokens": 1200000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Center the icon when the pane is collapsed", "tokens": 1500000, "api_calls": 3, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Make the nav-buttons 75px", "tokens": 800000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "Remove the tick mark on the toolbar", "tokens": 900000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Increase one or two pixel height on the main-toolbar", "tokens": 1100000, "api_calls": 3, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "Stats header should show the full name", "tokens": 1000000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "This moved very very left on the header", "tokens": 700000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Still not aligned on the toolbar", "tokens": 600000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "I cannot see any changes on the toolbar", "tokens": 800000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Reduce the header to 75px", "tokens": 1300000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "The diff popup still loading", "tokens": 1000000, "api_calls": 3, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Make the header bold", "tokens": 700000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "Align the values to the right", "tokens": 900000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Set the row padding to 12px", "tokens": 600000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "Use the teal colour for the active tab button", "tokens": 800000, "api_calls": 2, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "9e4057", "prompt": "Make the header look nicer, cleaner", "tokens": 1400000, "api_calls": 3, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+
+    { "session_id": "05b56f", "prompt": "JUST REFER THE TOPOLOGY. DO NOT PLAN A CHANGE IN TOPOLOGY. CHANGE ONLY IN THE FILES TAB.", "tokens": 2100000, "api_calls": 12, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Sync with feature/integrations-ui-redesign, carefully review the conflicts, keep the current changes isolated.", "tokens": 1800000, "api_calls": 9, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "WRITE TESTS, WRITE CODE, RUN TEST, then update the old tests for the Field 13D parser.", "tokens": 2400000, "api_calls": 18, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Do carefully review the code changes and generate a plan.", "tokens": 1500000, "api_calls": 10, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Generate a plan without affecting the function. Check the gaps.", "tokens": 1200000, "api_calls": 8, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Do a plan and ask the questions first before implementing.", "tokens": 900000, "api_calls": 4, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "05b56f", "prompt": "Plan this migration, list the gaps and risks.", "tokens": 1100000, "api_calls": 6, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "05b56f", "prompt": "Give me 3 options for the sidebar, don't implement yet.", "tokens": 700000, "api_calls": 3, "subagent_calls": 0, "effort": "medium", "model": "sonnet" },
+    { "session_id": "c69e32", "prompt": "Explore other layouts for the sidebar.", "tokens": 1600000, "api_calls": 22, "subagent_calls": 5, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Review the conflicts and the diff before commit.", "tokens": 800000, "api_calls": 5, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "05b56f", "prompt": "Review the changes, check it doesn't break the function.", "tokens": 900000, "api_calls": 6, "subagent_calls": 0, "effort": "high", "model": "opus" },
+
+    { "session_id": "9e4057", "prompt": "yes", "tokens": 500000, "api_calls": 1, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Continue", "tokens": 600000, "api_calls": 2, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "Yes commit the changes and push", "tokens": 700000, "api_calls": 4, "subagent_calls": 0, "effort": "high", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "ok proceed", "tokens": 400000, "api_calls": 1, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "do it", "tokens": 300000, "api_calls": 1, "subagent_calls": 0, "effort": "xhigh", "model": "opus" },
+    { "session_id": "9e4057", "prompt": "go ahead", "tokens": 400000, "api_calls": 1, "subagent_calls": 0, "effort": "xhigh", "model": "opus" }
+  ]
+}

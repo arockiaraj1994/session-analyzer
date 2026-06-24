@@ -1,0 +1,21 @@
+{
+  "name": "session-analyzer-marketplace",
+  "owner": {
+    "name": "arockiaraj",
+    "email": "arockiaraj@batonsystems.com"
+  },
+  "metadata": {
+    "description": "Marketplace for session-analyzer — a Claude Code usage grader."
+  },
+  "plugins": [
+    {
+      "name": "session-analyzer",
+      "source": "./",
+      "description": "Grade how you use Claude Code across 12 prompting/cost/workflow dimensions; renders an interactive HTML + Markdown + PDF report.",
+      "author": {
+        "name": "arockiaraj",
+        "email": "arockiaraj@batonsystems.com"
+      }
+    }
+  ]
+}
